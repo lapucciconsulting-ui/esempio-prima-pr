@@ -4,7 +4,7 @@ Piccolo progetto di prova per imparare il flusso di lavoro con Git, GitHub e le 
 
 ## Cosa fa
 
-Lo script `saluto.py` contiene una funzione che restituisce un saluto personalizato.
+Lo script `saluto.py` contiene una funzione che restituisce un saluto personalizzato.
 
 ## Uso
 
